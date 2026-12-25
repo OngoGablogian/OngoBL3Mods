@@ -1,0 +1,14 @@
+[project]
+name = "MyFavoriteMod"
+version = "1.0.0"
+authors = [{ name = "Ongo" }, { name = "milo" }]
+description = """Prevents dropping gear that's marked as a favorite. Ported from milo's Borderlands 2 mod "My Favorite Mod".
+
+https://github.com/OngoGablogian/OngoBL3Mods"""
+
+[tool.sdkmod]
+name = "My Favorite Mod"
+license = { name = "GPL3", url = "https://choosealicense.com/licenses/gpl-3.0/" }
+supported_games = ["BL3"]
+download = "https://github.com/OngoGablogian/OngoBL3Mods/raw/refs/heads/main/My%20Favorite%20Mod/MyFavoriteMod.sdkmod"
+version = "1.0.0"
