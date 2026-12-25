@@ -1,0 +1,30 @@
+# Ongo's Borderlands 3 Mods
+
+A collection of **Borderlands 3** mods for the [oak-mod-manager](https://github.com/bl-sdk/oak-mod-manager).
+
+## Mods
+
+| Mod | Description | Games | Download |
+| --- | --- | --- | --- |
+| [Map Defogger](Map%20Defogger/README.md) | Uncovers the entire map when you visit a location. Ported from Novenic's *Map De-fogger*. | Borderlands 3 | [MapDefogger.sdkmod](https://github.com/OngoGablogian/OngoBL3Mods/raw/refs/heads/main/Map%20Defogger/MapDefogger.sdkmod) |
+
+See each mod's README for features, options and credits.
+
+## Requirements
+
+- Borderlands 3
+- [oak-mod-manager](https://github.com/bl-sdk/oak-mod-manager) (the Python SDK)
+
+## Installation
+
+1. Download the `.sdkmod` file for the mod you want from the table above.
+2. Copy it into the `sdk_mods` folder inside your Borderlands 3 install folder.
+3. Start the game, open **Mods** from the main menu and enable the mod.
+
+## License
+
+Each mod is licensed separately; see the `LICENSE` file in its folder.
+
+## Issues
+
+If you run into any bugs or issues with these mods, please feel free to create an issue on the [GitHub page](https://github.com/OngoGablogian/OngoBL3Mods/issues).

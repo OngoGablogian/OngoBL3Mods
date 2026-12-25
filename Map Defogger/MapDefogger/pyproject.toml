@@ -1,0 +1,14 @@
+[project]
+name = "MapDefogger"
+version = "1.0.0"
+authors = [{ name = "Ongo" }]
+description = """Uncovers the entire map when you visit a location. Ported from Novenic's Borderlands 3 hotfix mod "Map De-fogger".
+
+https://github.com/OngoGablogian/OngoBL3Mods"""
+
+[tool.sdkmod]
+name = "Map Defogger"
+license = { name = "CC BY-SA 4.0", url = "https://creativecommons.org/licenses/by-sa/4.0/" }
+supported_games = ["BL3"]
+download = "https://github.com/OngoGablogian/OngoBL3Mods/raw/refs/heads/main/Map%20Defogger/MapDefogger.sdkmod"
+version = "1.0.0"
