@@ -6,6 +6,7 @@ A collection of **Borderlands 3** mods for the [oak-mod-manager](https://github.
 
 | Mod | Description | Games | Download |
 | --- | --- | --- | --- |
+| [Loot Level Editor](Loot%20Level%20Editor/README.md) | Change the level of your gear, duplicate it, and copy or paste item codes, right from your inventory. | Borderlands 3 | [LootLevelEditor.sdkmod](https://github.com/OngoGablogian/OngoBL3Mods/raw/refs/heads/main/Loot%20Level%20Editor/LootLevelEditor.sdkmod) |
 | [Map Defogger](Map%20Defogger/README.md) | Uncovers the entire map when you visit a location. Ported from Novenic's *Map De-fogger*. | Borderlands 3 | [MapDefogger.sdkmod](https://github.com/OngoGablogian/OngoBL3Mods/raw/refs/heads/main/Map%20Defogger/MapDefogger.sdkmod) |
 
 See each mod's README for features, options and credits.
