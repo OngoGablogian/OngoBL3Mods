@@ -10,6 +10,7 @@ from typing import Any
 
 from mods_base import ENGINE, get_pc
 from unrealsdk import logging
+from unrealsdk.hooks import prevent_hooking_direct_calls
 from unrealsdk.unreal import UObject, WeakPointer
 
 from .expansions import WEAPONS, expansion_parts, load_object
@@ -698,9 +699,11 @@ def _drop_and_destroy(
         else:
             on_done("Your original item was dropped on the ground next to you.")
 
-    character.GetInventoryComponent().ServerDropItem(
-        entry.Handle,
-        character.K2_GetActorLocation(),
-        get_pc().K2_GetActorRotation(),
-    )
+    # Mods like My Favorite Mod block dropping favorites, but this one's about to be replaced
+    with prevent_hooking_direct_calls():
+        character.GetInventoryComponent().ServerDropItem(
+            entry.Handle,
+            character.K2_GetActorLocation(),
+            get_pc().K2_GetActorRotation(),
+        )
     wait_for(find_dropped, on_found, INVENTORY_TIMEOUT)

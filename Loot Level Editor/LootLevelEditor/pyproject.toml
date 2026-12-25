@@ -1,6 +1,6 @@
 [project]
 name = "LootLevelEditor"
-version = "1.0.0"
+version = "1.0.1"
 authors = [{ name = "Ongo" }]
 description = """Change the level of your gear, duplicate it, and copy or paste item codes, right from your inventory.
 
@@ -11,4 +11,4 @@ name = "Loot Level Editor"
 license = { name = "GPL3", url = "https://choosealicense.com/licenses/gpl-3.0/" }
 supported_games = ["BL3"]
 download = "https://github.com/OngoGablogian/OngoBL3Mods/raw/refs/heads/main/Loot%20Level%20Editor/LootLevelEditor.sdkmod"
-version = "1.0.0"
+version = "1.0.1"
