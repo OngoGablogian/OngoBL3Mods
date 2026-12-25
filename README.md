@@ -6,6 +6,7 @@ A collection of **Borderlands 3** mods for the [oak-mod-manager](https://github.
 
 | Mod | Description | Games | Download |
 | --- | --- | --- | --- |
+| [Console Font Size](Console%20Font%20Size/README.md) | Changes the size of the text in the console. Split out of Pyrex's *Bonk Utilities*. | Borderlands 3 | [ConsoleFontSize.sdkmod](https://github.com/OngoGablogian/OngoBL3Mods/raw/refs/heads/main/Console%20Font%20Size/ConsoleFontSize.sdkmod) |
 | [Loot Level Editor](Loot%20Level%20Editor/README.md) | Change the level of your gear, duplicate it, and copy or paste item codes, right from your inventory. | Borderlands 3 | [LootLevelEditor.sdkmod](https://github.com/OngoGablogian/OngoBL3Mods/raw/refs/heads/main/Loot%20Level%20Editor/LootLevelEditor.sdkmod) |
 | [Map Defogger](Map%20Defogger/README.md) | Uncovers the entire map when you visit a location. Ported from Novenic's *Map De-fogger*. | Borderlands 3 | [MapDefogger.sdkmod](https://github.com/OngoGablogian/OngoBL3Mods/raw/refs/heads/main/Map%20Defogger/MapDefogger.sdkmod) |
 | [My Favorite Mod](My%20Favorite%20Mod/README.md) | Prevents dropping gear that's marked as a favorite. Ported from milo's *My Favorite Mod*. | Borderlands 3 | [MyFavoriteMod.sdkmod](https://github.com/OngoGablogian/OngoBL3Mods/raw/refs/heads/main/My%20Favorite%20Mod/MyFavoriteMod.sdkmod) |
