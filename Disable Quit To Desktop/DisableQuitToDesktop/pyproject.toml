@@ -1,0 +1,14 @@
+[project]
+name = "DisableQuitToDesktop"
+version = "1.0.0"
+authors = [{ name = "Ongo" }, { name = "Pyrex" }]
+description = """Stops the pause menu's Quit to Desktop button from closing the game, or hides it. Split out of Pyrex's "Bonk Utilities".
+
+https://github.com/OngoGablogian/OngoBL3Mods"""
+
+[tool.sdkmod]
+name = "Disable Quit To Desktop"
+license = { name = "GPL3", url = "https://choosealicense.com/licenses/gpl-3.0/" }
+supported_games = ["BL3"]
+download = "https://github.com/OngoGablogian/OngoBL3Mods/raw/refs/heads/main/Disable%20Quit%20To%20Desktop/DisableQuitToDesktop.sdkmod"
+version = "1.0.0"
